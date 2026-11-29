@@ -1,0 +1,11 @@
+[
+    {
+        "roll_no": "001",
+        "name": "XYZ",
+        "age": 18,
+        "marks": [
+            21.0
+        ],
+        "attendance": 99.0
+    }
+]
